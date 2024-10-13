@@ -1,5 +1,3 @@
-# Why Don't You Support...
-
 A list of ideas and why Gatherers4j currently does not support them.
 
 
