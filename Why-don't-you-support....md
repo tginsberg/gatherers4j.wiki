@@ -1,4 +1,4 @@
-A list of ideas and why Gatherers4j currently does not support them.
+A list of ideas and why Gatherers4j does not currently support them.
 
 
 ### `firstBy(fn)`
