@@ -36,6 +36,7 @@ Stream.of("A", "B")
     .toList();
 
 // [WithOrginal("A", "a"), WithOriginal("B", "b")]
+```
 
 ### `dropUntil(fn)`
 
